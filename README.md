@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Ollama Chatbox
 
-## Getting Started
+一個使用 Next.js + TypeScript + Tailwind CSS 構建的 Ollama 聊天界面。
 
-First, run the development server:
+## 功能特色
+
+- 🤖 連接本地 Ollama AI 模型
+- 💬 即時聊天界面
+- 🔄 模型選擇下拉選單
+- 🌙 深色模式支援
+- ⚡ Server Actions 處理 API 請求
+
+## 前置需求
+
+1. 安裝 [Ollama](https://ollama.com/) 並在本機運行
+2. 確保 Ollama 服務在 `http://localhost:11434` 可存取
+
+## 開發環境啟動
 
 ```bash
 npm run dev
-# or
+# 或
 yarn dev
-# or
+# 或
 pnpm dev
-# or
+# 或
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+開啟 [http://localhost:3000](http://localhost:3000) 開始使用。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 專案結構
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+app/
+├── actions/
+│   └── chat.ts          # Server Actions (getModels, chat)
+├── page.tsx             # 聊天界面
+├── layout.tsx           # 根布局
+└── globals.css          # 全域樣式
+```
 
-## Learn More
+## 技術堆疊
 
-To learn more about Next.js, take a look at the following resources:
+- **框架**: [Next.js 16](https://nextjs.org/) (App Router)
+- **語言**: TypeScript
+- **樣式**: Tailwind CSS 4
+- **套件**: ollama
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 部署
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+此專案可部署至 [Vercel](https://vercel.com/new) 或其他支援 Next.js 的平台。
 
-## Deploy on Vercel
+> **注意**: 部署後仍需連接至運行中的 Ollama 實例。
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
